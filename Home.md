@@ -1,7 +1,6 @@
 # 🧙 JIT
 Learn about tiered compilation and how methods are JIT compiled at runtime. 
 
-## Contents
 ### Introduction
 - [What is JIT](https://github.com/jvm-wiki/jit/wiki/Introduction#-what-is-jit)
 
